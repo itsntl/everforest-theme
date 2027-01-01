@@ -55,6 +55,12 @@ $P = "$HOME\.mirasim\bin\mirasim-publish.cmd"
 | 按钮文字 / 按钮 | 4.5 | 7.28 | 5.01 |
 | 终端文字 / 终端底 | 4.5 | 7.38 | 5.18 |
 
+## 问题反馈
+
+1. 配色建议、使用问题或新功能想法，欢迎到 [GitHub Issues](https://github.com/itsntl/everforest-theme/issues) 提出。
+2. 友好提醒：插件详情页的「Report this plugin」是提交给 Mira 平台审核团队的举报通道，开发者只能看到数量、看不到内容，所以普通建议请走 GitHub Issues。
+3. 如果主题列表里出现同名重复的 Everforest，通常是因为以前手动拷过 JSON 到本机主题目录（`.mirasim/themes`），删掉之前手动拷的旧 JSON 即可，插件版不受影响。
+
 ## 来源与许可
 
 - 调色板：[sainnhe/everforest 的 palette.md](https://github.com/sainnhe/everforest/blob/master/palette.md)，medium 档。
